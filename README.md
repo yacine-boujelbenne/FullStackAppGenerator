@@ -24,6 +24,14 @@ configurable `low` / `medium` / `high` security per entity, role-based access
 control (RBAC), method-level `@PreAuthorize` guards, permission codes, JWT
 refresh-token flow, and write-only sensitive fields (e.g. passwords).
 
+## Demo & Poster
+
+| Asset | Description |
+|-------|-------------|
+| [StockPro Focused Demo](./StockPro_Focused_Demo.mp4) | Short demo showcasing the generated application core flows. |
+| [StockPro Full Process (1.25x)](./StockPro_Full_Process_1_25x.mp4) | Full end-to-end generation and run-through at 1.25× speed. |
+| [Information System Generator Infographic](./Information%20System%20Generator%20Infographic.png) | Project poster summarizing the generator architecture, security levels, and full-stack output. |
+
 ## 2. What it generates
 
 ### Backend (per entity)
