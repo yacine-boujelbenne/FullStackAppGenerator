@@ -26,11 +26,24 @@ refresh-token flow, and write-only sensitive fields (e.g. passwords).
 
 ## Demo & Poster
 
+### Poster
+
+![Information System Generator Infographic](./Information%20System%20Generator%20Infographic.png)
+
+### Demo videos
+
 | Asset | Description |
 |-------|-------------|
 | [StockPro Focused Demo](./StockPro_Focused_Demo.mp4) | Short demo showcasing the generated application core flows. |
 | [StockPro Full Process (1.25x)](./StockPro_Full_Process_1_25x.mp4) | Full end-to-end generation and run-through at 1.25× speed. |
-| [Information System Generator Infographic](./Information%20System%20Generator%20Infographic.png) | Project poster summarizing the generator architecture, security levels, and full-stack output. |
+
+<details>
+<summary>Watch demo videos inline</summary>
+
+<video controls src="./StockPro_Focused_Demo.mp4" width="100%" title="StockPro Focused Demo"></video>
+<video controls src="./StockPro_Full_Process_1_25x.mp4" width="100%" title="StockPro Full Process (1.25x)"></video>
+
+</details>
 
 ## 2. What it generates
 
