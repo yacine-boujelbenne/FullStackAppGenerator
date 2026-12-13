@@ -1,0 +1,52 @@
+{
+  "targets": [
+    "backend",
+    "frontend"
+  ],
+  "appName": "StockPro",
+  "appType": "REST API",
+  "basePackage": "com.stockpro",
+  "outputDir": "generated-app",
+  "database": "postgresql",
+  "buildTool": "maven",
+  "javaVersion": "17",
+  "springBootVersion": "3.2.0",
+  "security": {
+    "level": "medium",
+    "authenticationType": "jwt",
+    "methodSecurity": true,
+    "permissionPrefix": "ADMIN"
+  },
+  "features": {
+    "pagination": true,
+    "search": true,
+    "filtering": true,
+    "export": true,
+    "auditFields": true,
+    "softDelete": true,
+    "apiDocumentation": true
+  },
+  "frontend": {
+    "framework": "next",
+    "buildTool": "next-cli",
+    "uiLibrary": "tailwind",
+    "state": "zustand",
+    "features": {
+      "pagination": true,
+      "search": true,
+      "filtering": true,
+      "export": true,
+      "i18n": false,
+      "theming": true
+    }
+  },
+  "entityCount": 1,
+  "entityOrder": [
+    "User"
+  ],
+  "generationOrder": [
+    "User"
+  ],
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-10-04T20:06:45.467Z"
+}
